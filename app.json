@@ -37,6 +37,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "29e58f09-8aa3-4347-8ab6-c45db4cb9a2a"
+      }
+    },
+    "owner": "hiof-aron"
   }
 }
